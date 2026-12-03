@@ -1,0 +1,92 @@
+[
+  {
+    "id": "tenancy_rent_increase",
+    "category": "Tenancy & Housing",
+    "keywords": ["rent", "increase", "landlord", "rent hike", "lease", "raising rent", "rent notice"],
+    "title": "Landlord Rent Increase Regulations & Tenant Rights",
+    "summary": "Landlords are prohibited from arbitrarily raising rent without adequate written notice and valid contractual/legal grounds.",
+    "applicable_laws": "Rent Restriction Act & Landlord and Tenant (Shops, Hotels and Catering Establishments) Act",
+    "details": "1. **Written Notice Requirement**: Landlords must provide a formal written notice at least 30 to 90 days before any proposed rent increase, depending on your lease agreement.\n2. **Frequency of Increase**: Rent cannot be increased within the middle of a fixed-term lease unless explicitly stated in the signed agreement.\n3. **Unreasonable Increases**: If the increase is extortionate, tenants can lodge a dispute with the local Rent Restriction Tribunal.\n4. **Tenant Action**: Do not withhold rent entirely; continue paying the agreed rate while serving a written objection to the landlord.",
+    "action_steps": ["Check your signed lease agreement terms.", "Request written justification from the landlord for the increase.", "File a complaint with the Rent Restriction Tribunal if negotiations fail."]
+  },
+  {
+    "id": "tenancy_eviction",
+    "category": "Tenancy & Housing",
+    "keywords": ["evict", "eviction", "lock out", "lockout", "kick out", "throw out", "belongings", "seize property"],
+    "title": "Illegal Eviction Remedies & Lockout Rights",
+    "summary": "Forcible eviction, changing locks, or seizing tenant belongings without a court order is strictly illegal.",
+    "applicable_laws": "Landlord and Tenant Act & Penal Code (Illegal Distress)",
+    "details": "1. **Court Order Mandatory**: A landlord cannot evict a tenant or lock them out without obtaining a formal Eviction Order from a court or tribunal.\n2. **Seizure of Goods**: It is illegal for a landlord to seize tenant property (distress for rent) without a valid court warrant.\n3. **Utilities Disconnection**: Cutting off water, electricity, or essential utilities to force a tenant out constitutes illegal harassment.\n4. **Emergency Remedies**: If locked out unlawfully, report the incident at the nearest police station to obtain an Occurrence Book (OB) entry and seek an injunction order.",
+    "action_steps": ["Obtain an OB number from the local police station.", "Document all communications and take photos/videos of locked doors.", "Apply for an emergency injunction at the Magistrates Court or Rent Tribunal."]
+  },
+  {
+    "id": "employment_termination",
+    "category": "Employment & Labor",
+    "keywords": ["fire", "fired", "terminat", "sack", "sacked", "layoff", "retrench", "notice period", "dismissal"],
+    "title": "Fair Termination Notice & Summary Dismissal Rules",
+    "summary": "Employers must follow fair administrative procedures and provide statutory notice or pay before terminating employment.",
+    "applicable_laws": "Employment Act & Labor Relations Act",
+    "details": "1. **Statutory Notice Period**: Employees are entitled to 28 days' written notice (or 1 month's salary in lieu of notice) for monthly contracts.\n2. **Reasonable Cause**: Termination must be grounded on valid operational requirements, misconduct, or incapacity, proved through a disciplinary hearing.\n3. **Unfair Dismissal**: Terminating an employee without giving them an opportunity to defend themselves is grounds for a wrongful dismissal claim.\n4. **Dues Owed**: Upon termination, the employer must settle all accrued salary, pending leave days, and statutory dues.",
+    "action_steps": ["Request a written letter of termination detailing specific reasons.", "Gather your employment contract, payslips, and performance records.", "File a dispute with the County Labor Office or Employment and Labor Relations Court within 3 years."]
+  },
+  {
+    "id": "employment_unpaid_salary",
+    "category": "Employment & Labor",
+    "keywords": ["salary", "unpaid", "wages", "paycheck", "delayed pay", "overtime", "deduction", "boss wont pay"],
+    "title": "Unpaid Salary Recovery & Wage Theft Remedies",
+    "summary": "Employers are legally obligated to pay agreed remuneration on fixed pay dates without unauthorized deductions.",
+    "applicable_laws": "Employment Act (Protection of Wages)",
+    "details": "1. **Timely Payment**: Wages must be paid directly to the employee on or before the end of each wage period.\n2. **Unauthorized Deductions**: Employers cannot deduct money for damages, penalties, or losses without written consent and statutory authorization.\n3. **Interest & Penalties**: Courts can order employers to pay interest on delayed salaries and damages for breach of contract.\n4. **Recourse**: Write a formal Demand Letter requesting settlement within 7-14 days before taking legal action.",
+    "action_steps": ["Submit a written demand letter to HR or management.", "Report the non-payment to the local Labor Officer for mediation.", "File a suit at the Employment and Labor Relations Court for wage recovery."]
+  },
+  {
+    "id": "land_boundary_dispute",
+    "category": "Land & Property",
+    "keywords": ["land", "boundary", "encroach", "title deed", "beacons", "surveyor", "land dispute", "plot"],
+    "title": "Land Boundary Disputes & Survey Procedures",
+    "summary": "Land boundaries must be established according to official registry maps and verified by certified surveyors.",
+    "applicable_laws": "Land Registration Act & Land Survey Act",
+    "details": "1. **Official Boundary Inspection**: Request a boundary re-establishment survey through the County Land Registrar.\n2. **Cadastral Maps**: Registry Index Maps (RIM) held at the Ministry of Lands govern the exact boundary dimensions.\n3. **Encroachment Remedies**: If a neighbor erects structures on your land, do not demolish it forcibly; seek an order of removal.\n4. **Court Jurisdiction**: Unresolved land boundary disputes fall under the Environment and Land Court (ELC).",
+    "action_steps": ["Obtain an official copy of the Registry Index Map (RIM).", "Hire a licensed surveyor to conduct a beacon re-establishment.", "Apply to the Land Registrar or Environment and Land Court for boundary determination."]
+  },
+  {
+    "id": "family_divorce_custody",
+    "category": "Family & Child Law",
+    "keywords": ["divorce", "custody", "child support", "maintenance", "marriage", "separation", "alimony", "matrimonial"],
+    "title": "Child Custody, Maintenance & Matrimonial Property Rights",
+    "summary": "Child welfare is the primary legal consideration in custody disputes, and spousal contributions determine property division.",
+    "applicable_laws": "Children Act & Matrimonial Property Act",
+    "details": "1. **Best Interests of the Child**: Legal and physical custody decisions prioritize the child's health, education, and emotional stability.\n2. **Parental Responsibility**: Both parents share an equal duty to provide food, shelter, medical care, and education fees regardless of marital status.\n3. **Matrimonial Property**: Property acquired during marriage is shared based on financial and non-financial (housework, child-rearing) contributions.\n4. **Protection Orders**: Survivors of domestic violence can obtain immediate restraining orders under the Protection against Domestic Violence Act.",
+    "action_steps": ["File a Child Maintenance/Custody application at the Children's Court.", "Keep proof of child-related expenses (school fees receipts, medical bills).", "Seek mediation through the Children's Department or a certified family mediator."]
+  },
+  {
+    "id": "criminal_arrest_rights",
+    "category": "Criminal Law & Rights",
+    "keywords": ["arrest", "police", "bail", "bond", "custody", "handcuff", "station", "ob number", "rights on arrest"],
+    "title": "Rights Upon Police Arrest & Bail Applications",
+    "summary": "Every arrested person has fundamental constitutional rights including the right to remain silent and 24-hour court appearance.",
+    "applicable_laws": "Constitution of Kenya (Article 49) & Criminal Procedure Code",
+    "details": "1. **Prompt Explanation**: Police must inform you immediately of the reason for arrest in a language you understand.\n2. **Right to Silence**: You have the right to remain silent and consult an advocate before making any statement.\n3. **24-Hour Rule**: An arrested person must be brought before a court within 24 hours (or next court day if weekend).\n4. **Right to Bail/Bond**: You are entitled to be released on reasonable bond or cash bail pending trial unless compelling reasons exist.",
+    "action_steps": ["Refuse to sign blank or forced statements; request your legal advocate.", "Inform family or friends to visit the police station to arrange cash bail.", "Ensure an OB (Occurrence Book) number is assigned to your entry."]
+  },
+  {
+    "id": "consumer_fraud_refund",
+    "category": "Consumer Protection",
+    "keywords": ["fraud", "scam", "refund", "defective", "warranty", "consumer", "cheat", "fake product", "merchant"],
+    "title": "Consumer Protection Rights & Refund Claims",
+    "summary": "Consumers are legally protected against false advertising, defective products, and unfair trade practices.",
+    "applicable_laws": "Consumer Protection Act",
+    "details": "1. **Implied Warranty**: Goods sold must be of merchantable quality, fit for purpose, and match their description.\n2. **Right to Refund or Replacement**: If a product is defective, consumers have the right to a replacement, repair, or full refund.\n3. **False Advertising**: Misleading claims regarding price, quality, or origination are punishable by fine or imprisonment.\n4. **Recourse**: Report non-compliant businesses to the Competition Authority or Consumer Protection Agency.",
+    "action_steps": ["Retain purchase receipts, invoices, and product packaging.", "Issue a formal written complaint to the merchant demanding a refund.", "Lodge a complaint with the Consumer Federation or Competition Authority."]
+  },
+  {
+    "id": "greetings_help",
+    "category": "General Information",
+    "keywords": ["hello", "hi", "hey", "greetings", "help", "who are you", "what can you do", "info"],
+    "title": "AI Legal Aid Assistant Overview",
+    "summary": "Welcome to the AI Legal Aid Assistant! We provide offline, instant legal guidance and rights information.",
+    "applicable_laws": "National Legal Aid Act & Public Information Regulations",
+    "details": "I am your offline **Legal Aid Assistant**. I can help you understand your legal rights and remedies across multiple areas:\n\n- 🏠 **Tenancy & Housing**: Rent increases, illegal evictions, lease agreements.\n- 💼 **Employment & Labor**: Unpaid wages, wrongful dismissal, contracts, notice periods.\n- 🚜 **Land & Real Estate**: Title verification, boundary disputes, adverse possession.\n- 👨‍👩‍👧 **Family & Children**: Custody, maintenance, divorce, inheritance.\n- 🚔 **Police & Criminal Rights**: Arrest rights, bail/bond, OB registration.\n- 🛒 **Consumer & Online Fraud**: Defective products, merchant refunds, scam reporting.\n\nSimply type your legal question or topic below to get started!",
+    "action_steps": ["Ask a specific question like: 'What are my rights if my landlord increases rent?'", "Specify the legal area you need assistance with."]
+  }
+]
